@@ -9,4 +9,4 @@ const b = 20;
 
 const result = a + b;
 
-console.log(`Addition of ${a} and ${b} = ${result}`);
+console.log(`division  of ${a} and ${b} = ${result}`);
